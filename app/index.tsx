@@ -51,7 +51,7 @@ export default function Index() {
     });
 
     alert("✅ User saved successfully!");
-    fetchUsers();
+    
   };
 
   // ✅ Fetch data
@@ -162,7 +162,6 @@ const deleteUsersTable = async () => {
       {users.map((u,i) => (
         <Text key={i}>{u.name} - {u.email}</Text>
       ))}
-
     </ScrollView>
   );
 }
